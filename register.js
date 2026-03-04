@@ -1,1 +1,1 @@
-function register()
+function register( ): HOTFIXED
